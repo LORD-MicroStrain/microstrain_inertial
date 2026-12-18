@@ -39,5 +39,5 @@ int main(int argc, char **argv)
   // Shut down anything remaining using the ROS shutdown call
   rclcpp::shutdown();
 
-  return 0;
+  return status;
 }
